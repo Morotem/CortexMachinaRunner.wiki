@@ -101,4 +101,6 @@ interface EmotionWeight{
 }
 ```
 
+# Mockup
 
+[Whiteboard.pdf](Cortex%20Machina%20ed51f59b846c4279bda8b733ecfc3996/Whiteboard.pdf)
